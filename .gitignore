@@ -2,7 +2,12 @@ bin
 config*.json
 !config.sample.json
 .direnv
-standupbot
+/standupbot
 passwordfile
 .envrc.user
 *.swp
+
+# maubot plugin build artifacts
+*.mbp
+__pycache__/
+*.pyc
